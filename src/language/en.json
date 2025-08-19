@@ -1,5 +1,6 @@
 {
   "greeting": "Hello",
   "about": "About Us",
-  "contact": "Contact"
+  "contact": "Contact",
+  "footer-info" : "© 2025 Your Company. All rights reserved."
 }

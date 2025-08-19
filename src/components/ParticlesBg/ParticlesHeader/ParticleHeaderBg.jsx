@@ -182,7 +182,7 @@ export default function ParticleHeaderBg() {
                   height: 20,
                 },
                 {
-                  src: "https://e7.pngegg.com/pngimages/889/976/png-clipart-the-c-programming-language-computer-programming-programming-miscellaneous-blue-thumbnail.png", // c#
+                  src: "https://firebase.google.com/static/downloads/brand-guidelines/PNG/logo-vertical.png?hl=es-419", // Firebase
                   width: 20,
                   height: 20,
                 },

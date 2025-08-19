@@ -72,8 +72,8 @@ const Project = () => {
                                 <span> -</span> NodeJS
                                 <span> -</span> MongoDB
                             </p>
-                            <a href="#" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
-                            <a href="#" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
+                            <a href="https://arunchy07.github.io/Bluemoo/" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
+                            <a href="https://arunchy07.github.io/Bluemoo/" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
                         </div>
                     </SwiperSlide>
                     <SwiperSlide className='caja'>

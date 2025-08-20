@@ -76,102 +76,51 @@
 
 /********************** Proyectos seccion **********************/
 
-.mas-proyect {
-  margin-top: 8rem;
-}
-
-.nav-proj {
-  display: flex;
-  justify-content: center;
-  right: 0;
-}
-
-.nav-proj a {
-  margin: 0 2rem;
-}
 .projects__grid {
+  /* Using a modern, responsive grid for an automatic layout */
   display: grid;
-  grid-template-areas:
-    "img-1 	img-1	img-1	img-2   img-2	img-2"
-    "img-3	img-3	img-4	img-4   img-5	img-5"
-    "img-6	img-6	img-7	img-7   img-8	img-8"
-    "img-9	img-9	img-10	img-10  img-11	img-11"
-    "img-12	img-12	img-13	img-13  img-14	img-14"
-    "img-15	img-15	img-16	img-16  img-17	img-17";
-  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px; /* Increased gap for better spacing between cards */
   margin-top: 6rem;
+  padding: 0 20px;
 }
 
-.proyecto-none {
-  display: none;
+/* Updated Projects Item for a Card-like Look */
+.projects__item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
 }
 
+/* Hover effect for a more interactive UI */
+.projects__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Style for the project images within the grid */
 .projects__img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
   cursor: pointer;
+  filter: brightness(0.95);
+  transition: filter 0.3s ease;
 }
 
-.projects__item:nth-of-type(1) {
-  grid-area: img-1;
-}
-.projects__item:nth-of-type(2) {
-  grid-area: img-2;
+.projects__item:hover .projects__img {
+  filter: brightness(1.05);
 }
 
-.projects__item:nth-of-type(3) {
-  grid-area: img-3;
-}
+/* You can safely delete all of the hard-coded nth-of-type selectors */
+/* .projects__item:nth-of-type(1) { grid-area: img-1; } ... etc. */
 
-.projects__item:nth-of-type(4) {
-  grid-area: img-4;
-}
-
-.projects__item:nth-of-type(5) {
-  grid-area: img-5;
-}
-
-.projects__item:nth-of-type(6) {
-  grid-area: img-6;
-}
-
-.projects__item:nth-of-type(7) {
-  grid-area: img-7;
-}
-
-.projects__item:nth-of-type(8) {
-  grid-area: img-8;
-}
-
-.projects__item:nth-of-type(9) {
-  grid-area: img-9;
-}
-
-.projects__item:nth-of-type(10) {
-  grid-area: img-10;
-}
-
-.projects__item:nth-of-type(11) {
-  grid-area: img-11;
-}
-
-.projects__item:nth-of-type(12) {
-  grid-area: img-12;
-}
-
-.projects__item:nth-of-type(13) {
-  grid-area: img-13;
-}
-
-.projects__item:nth-of-type(14) {
-  grid-area: img-14;
-}
-.projects__item:nth-of-type(15) {
-  grid-area: img-15;
-}
-.projects__item:nth-of-type(16) {
-  grid-area: img-16;
+.proyecto-none {
+  display: none;
 }
 
 .mas-proyect .btn-info {
@@ -179,6 +128,7 @@
   justify-content: center;
   margin-top: 2rem;
 }
+
 /********************** Modal **********************/
 
 .overlay {
@@ -188,28 +138,31 @@
   top: 0;
   left: 0;
   background: rgba(0, 0, 0, 0.5);
-  padding: 4rem;
+  padding: 2rem;
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 200;
+  overflow-y: auto;
 }
 
 .contenedor-modal {
-  max-width: 700px;
+  max-width: 900px;
   background: #fff;
   position: relative;
   border-radius: 5px;
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-  padding: 20px;
-  margin: 5rem 2rem 0 0;
+  padding: 2rem;
+  margin: 2rem;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
 }
-
 
 .boton-cerrar {
   position: absolute;
-  top: 3px;
-  right: 2px;
+  top: 10px;
+  right: 10px;
   width: 30px;
   height: 30px;
   border: none;
@@ -217,7 +170,7 @@
   cursor: pointer;
   transition: 0.3s ease all;
   border-radius: 5px;
-  color: var(--black);
+  color: #000;
 }
 
 .boton-cerrar svg {
@@ -225,32 +178,41 @@
   height: 100%;
 }
 
-.eins-modal-preview {
-  max-width: 350px;
-  width: 90%;
-  margin: 0 auto;
+.pw-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
+
+@media (min-width: 768px) {
+  .pw-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.eins-modal-preview {
+  max-width: 100%;
+  width: 100%;
+}
+
 .eins-modal-preview img {
   width: 100%;
+  height: auto;
   border-radius: 1rem;
 }
 
-.pw-content {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, auto));
-  gap: 2rem;
-}
 .eins-modal-text p {
   font-size: 1.7rem;
 }
 
 .eins-modal-text-2 {
   padding: 5rem 0 2rem;
-  font-size: 1.5rem!important;
+  font-size: 1.5rem;
 }
 
 .eins-modal-text-2 a {
-  color: var(--secundario);
+  color: #2ecc71;
 }
 
 .eins-modal-tec img {
@@ -258,7 +220,6 @@
   height: 3rem;
   margin: 1rem 2rem 1rem 0;
 }
-
 
 .eins-modal-tec-2 img {
   width: 2.8rem;
@@ -279,8 +240,10 @@
 .eins-modal-text-3 {
   font-size: 1.7rem;
   font-weight: bold;
-  color: var(--black);
+  color: #000;
 }
+
+
 
 /********************** Media Q **********************/
 

@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/arun_portfolio-main/static/css/main.4c3fcac4.css",
+    "main.js": "/arun_portfolio-main/static/js/main.9dbc97db.js",
+    "static/js/787.873569fe.chunk.js": "/arun_portfolio-main/static/js/787.873569fe.chunk.js",
+    "static/media/proyecto-6.png": "/arun_portfolio-main/static/media/proyecto-6.2c97d3a5f976154d7eb1.png",
+    "static/media/proyecto-3.png": "/arun_portfolio-main/static/media/proyecto-3.3ef0fca496e5dfd85011.png",
+    "static/media/proyecto-9.png": "/arun_portfolio-main/static/media/proyecto-9.8438386cd3f24b343966.png",
+    "static/media/proyecto-5.png": "/arun_portfolio-main/static/media/proyecto-5.d56610e9137a20713c50.png",
+    "static/media/cv.pdf": "/arun_portfolio-main/static/media/cv.a810b90ec91678621ac6.pdf",
+    "static/media/Arun.png": "/arun_portfolio-main/static/media/Arun.ad3ac6cb41a5baf6759f.png",
+    "static/media/home.jpg": "/arun_portfolio-main/static/media/home.4a1ce491b7da0f8e8813.jpg",
+    "static/media/proyecto-7.png": "/arun_portfolio-main/static/media/proyecto-7.7ca92cd6a57bbfcaf25d.png",
+    "static/media/Arunlogo.png": "/arun_portfolio-main/static/media/Arunlogo.bc1e44a62f60f85c4511.png",
+    "static/media/proyecto-8.png": "/arun_portfolio-main/static/media/proyecto-8.82692d935e013a50b7b9.png",
+    "static/media/Arunlogo.jpg": "/arun_portfolio-main/static/media/Arunlogo.17a4e871157db0976721.jpg",
+    "index.html": "/arun_portfolio-main/index.html",
+    "main.4c3fcac4.css.map": "/arun_portfolio-main/static/css/main.4c3fcac4.css.map",
+    "main.9dbc97db.js.map": "/arun_portfolio-main/static/js/main.9dbc97db.js.map",
+    "787.873569fe.chunk.js.map": "/arun_portfolio-main/static/js/787.873569fe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c3fcac4.css",
+    "static/js/main.9dbc97db.js"
+  ]
+}

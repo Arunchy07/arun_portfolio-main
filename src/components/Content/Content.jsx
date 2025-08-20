@@ -7,7 +7,7 @@ import { Link } from 'react-scroll';
 // Social media data for easier management and to prevent code duplication
 const socialLinks = [
     { id: 'linkedin', url: 'https://www.linkedin.com/in/arun-singh-5a0237303', icon: 'fab fa-linkedin', delay: '1200' },
-    { id: 'github', url: 'https://github.com/', icon: 'fab fa-github', delay: '1400' },
+    { id: 'github', url: 'https://github.com/Arunchy07', icon: 'fab fa-github', delay: '1400' },
     { id: 'instagram', url: 'https://www.instagram.com/arun_ch0udhary_/', icon: 'fab fa-instagram', delay: '1600' },
     { id: 'whatsapp', url: 'https://api.whatsapp.com/send?phone=918082065540', icon: 'fab fa-whatsapp', delay: '1800' },
 ];

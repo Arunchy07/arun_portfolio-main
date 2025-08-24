@@ -65,10 +65,7 @@ const Project = () => {
                             <p className="tecnologias">
                                 React
                                 <span> -</span> CSS
-                                <span> -</span> Redux
                                 <span> -</span> Bootstrap
-                                <span> -</span> TypeScript
-                                <span> -</span> Solidity
                                 <span> -</span> NodeJS
                                 <span> -</span> MongoDB
                             </p>
@@ -105,18 +102,18 @@ const Project = () => {
 
                         />
                         <div className="content">
-                            <h3>BLISS PHOOL</h3>
+                            <h3>BuyOro</h3>
                             <p>
-                                Flower Suggestion Website
+                                E-Commerce Project
                             </p>
                             <p className="tecnologias">
                                 React
-                                <span> -</span> CSS
-                                <span> -</span> NodeJS
-                                <span> -</span> ExpressJS
-                                <span> -</span> PostgreSQL
+                                <span> -</span> TailwindCSS
+                                <span> -</span> Django
+                                <span> -</span> MongoDB
+                                <span> -</span> Netlify
                             </p>
-                            <a href="#" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
+                            <a href="https://68aa8da85f3d2e1feedd7227--buyoro.netlify.app/" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
                             <a href="#" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
                         </div>
                     </SwiperSlide>

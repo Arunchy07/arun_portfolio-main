@@ -60,7 +60,8 @@ const Project = () => {
                 className="projects__img"
               />
             </button>
-          </div>       
+          </div> 
+      
           <div className="projects__item">
             <button
               onClick={() => cambiarEstadoModal6(!estadoModal6)}
@@ -103,6 +104,7 @@ const Project = () => {
               />
             </button>
           </div>
+
           <div className="projects__item">
             <button
               onClick={() => cambiarEstadoModal8(!estadoModal8)}
@@ -242,17 +244,17 @@ const Project = () => {
               <p>
                 <FormattedMessage
                   id="projects-info-6-p2"
-                  defaultMessage="Discover vibrant, handpicked blooms—roses, lilies, orchids, tulips—perfect for every occasion, expressing love, joy, and heartfelt moments."
+                  defaultMessage="Clothing products include a wide range of apparel such as shirts, t-shirts, trousers, dresses, ethnic wear, jackets, and more. They are designed to meet different styles, occasions, and seasons, offering comfort, quality fabrics, and trendy fashion choices for men, women, and kids."
                 />
               </p>
               <div className="eins-modal-text-2">
                 <span>Link:</span>{" "}
                 <a
-                  href=" https://bliss_Phool.com"
+                  href=" https://BuyOro.com"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  https://bliss_Phool.com
+                  https://68aa8da85f3d2e1feedd7227--buyoro.netlify.app/
                 </a>
               </div>
               <div className="eins-modal-text-3">
